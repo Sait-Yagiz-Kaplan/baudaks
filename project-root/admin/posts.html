@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baüdaks Admin</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="./admin.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-light bg-white sticky-top border-bottom border-secondary">
+  <div class="container-fluid">
+    <a class="navbar-brand mb-0 h1" href="./posts.html">Baüdaks • Admin</a>
+    <div class="d-flex align-items-center gap-2">
+      <a class="btn btn-link btn-sm text-decoration-none" href="./posts.html">Gönderiler</a>
+      <a class="btn btn-link btn-sm text-decoration-none" href="./settings.html">Site Ayarları</a>
+      <a class="btn btn-outline-dark btn-sm" href="/" target="_blank">Siteyi Aç</a>
+      <button class="btn btn-danger btn-sm" id="btnLogout" type="button">Çıkış</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-4">
+  <div class="row g-4">
+    <div class="col-lg-5">
+      <div class="card bg-white border-secondary shadow-sm">
+        <div class="card-header bg-white border-secondary"><strong>Yeni / Güncelle</strong></div>
+        <div class="card-body">
+          <form id="postForm">
+            <input type="hidden" id="postId">
+
+            <div class="mb-2">
+              <label class="form-label">Başlık</label>
+              <input class="form-control form-control-sm" id="title" required>
+            </div>
+
+            <div class="row g-2">
+              <div class="col-6">
+                <label class="form-label">Kategori</label>
+                <select class="form-select form-select-sm" id="category">
+                  <option>Tırmanış</option>
+                  <option>Yürüyüş</option>
+                  <option>Etkinlik</option>
+                  <option>Duyuru</option>
+                  <option>Diğer</option>
+                </select>
+              </div>
+              <div class="col-6">
+                <label class="form-label">Slug (opsiyonel)</label>
+                <input class="form-control form-control-sm" id="slug" placeholder="boş bırakırsan başlıktan">
+              </div>
+            </div>
+
+            <div class="row g-2 mt-1">
+              <div class="col-6">
+                <label class="form-label">Yazar</label>
+                <input class="form-control form-control-sm" id="author" value="Admin">
+              </div>
+              <div class="col-6">
+                <label class="form-label">Tarih</label>
+                <input type="date" class="form-control form-control-sm" id="date">
+              </div>
+            </div>
+
+            <div class="mt-2">
+              <label class="form-label d-flex justify-content-between align-items-center">
+                <span>Kapak Görseli (URL)</span>
+                <button class="btn btn-outline-secondary btn-sm" id="btnUpload" type="button">Yükle</button>
+              </label>
+              <input class="form-control form-control-sm" id="image" placeholder="/uploads/... veya assets/img/...">
+              <input type="file" id="fileInput" class="d-none" accept="image/*">
+            </div>
+
+            <div class="mt-2">
+              <label class="form-label">Özet</label>
+              <textarea class="form-control form-control-sm" id="excerpt" rows="2"></textarea>
+            </div>
+
+            <div class="mt-2">
+              <label class="form-label">İçerik (HTML)</label>
+              <textarea class="form-control form-control-sm" id="content" rows="6"></textarea>
+            </div>
+
+            <div class="row g-2 mt-2">
+              <div class="col-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="featured">
+                  <label class="form-check-label" for="featured">Featured</label>
+                </div>
+              </div>
+              <div class="col-4">
+                <label class="form-label">Sıra</label>
+                <input type="number" class="form-control form-control-sm" id="order" value="0">
+              </div>
+              <div class="col-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="published" checked>
+                  <label class="form-check-label" for="published">Yayında</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-2 mt-2">
+              <div class="col-6">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="trending">
+                  <label class="form-check-label" for="trending">Trending'e Ekle</label>
+                </div>
+              </div>
+              <div class="col-6">
+                <label class="form-label">Trend Sıra</label>
+                <input type="number" class="form-control form-control-sm" id="trendingOrder" value="0">
+              </div>
+            </div>
+
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn btn-primary btn-sm" type="submit">Kaydet</button>
+              <button class="btn btn-outline-dark btn-sm" type="button" id="btnReset">Formu Temizle</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-7">
+      <div class="card bg-white border-secondary shadow-sm mb-4">
+        <div class="card-header bg-white border-secondary d-flex justify-content-between align-items-center">
+          <strong>Slider Görselleri</strong>
+          <div class="d-flex gap-2">
+            <input class="form-control form-control-sm" id="sliderUrl" placeholder="/uploads/... veya assets/img/..." style="max-width:320px">
+            <button class="btn btn-outline-secondary btn-sm" id="btnSliderUpload" type="button">Yükle</button>
+            <button class="btn btn-primary btn-sm" id="btnSliderAdd" type="button">Ekle</button>
+            <input type="file" id="sliderFile" class="d-none" accept="image/*">
+          </div>
+        </div>
+        <div class="card-body">
+          <div id="sliderList" class="row g-3"></div>
+        </div>
+      </div>
+      
+
+      <div class="card bg-white border-secondary shadow-sm">
+        <div class="card-header bg-white border-secondary d-flex justify-content-between align-items-center">
+          <strong>Kayıtlar</strong>
+          <div class="d-flex gap-2">
+            <select class="form-select form-select-sm" id="filterCategory">
+              <option value="">Tümü</option>
+              <option>Tırmanış</option>
+              <option>Yürüyüş</option>
+              <option>Etkinlik</option>
+              <option>Duyuru</option>
+              <option>Diğer</option>
+            </select>
+            <button class="btn btn-outline-secondary btn-sm" id="btnReload">Yenile</button>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover align-middle mb-0">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Başlık</th>
+                <th>Kat.</th>
+                <th>Yayın</th>
+                <th>Feat</th>
+                <th>Trend</th>
+                <th>Sıra</th>
+                <th>İşlem</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="./common.js"></script>
+<script src="./admin.js"></script>
+</body>
+</html>

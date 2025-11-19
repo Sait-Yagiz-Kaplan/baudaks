@@ -1,0 +1,73 @@
+{
+  "about": {
+    "whoWeAre": "Biz kimiz",
+    "headline": "BAÜDAKS",
+    "intro": "Balıkesir Üniversitesi Dağcılık ve Kış Sporları Topluluğu (BAÜDAKS)\n\n Baudaks ailesine hoş geldin. Bizi tanımak için bir kaç dakikanı ayırman yeterli. Biz durağan üniversite hayatından sıkılmış gerçek bir tutku ve spor arayan öğrencilerdik. Baudaks ile karşılaştığımızda aradığımız her şeyin ve daha fazlasının yıllardır burada olduğunu fark ettik.\n\n Doğaya tutkusu olan gençlerin bir araya geldiği, adrenalin, keşif ve öğrenme dolu bir topluluk: BAÜDAKS. Balıkesir Üniversitesi Dağcılık ve Kış Sporları Topluluğu Serhat ALKIVILCIM, Aytuğ YARMAZ ve Kutlay ÇULHA tarafından 1999 yılında kurulan topluluğumuz, üniversite öğrencilerine dağcılık ve kış sporları alanında kapsamlı bir deneyim sunmayı amaçlar.\n\nTopluluk olarak hedefimiz yalnızca tırmanmak ya da kar üzerinde yürümek değildir. Biz doğayla uyum içinde olmayı, ekip çalışmasını, güvenli hareket etmeyi ve doğa bilincini aşılamayı da önemsiyoruz. Her seviyeden doğa sever öğrenciye açığız. Yeni başlayanlardan deneyimli dağcıya kadar herkesin kendine uygun etkinlik bulabileceği bir ortam sağlarız.\n\nYıl boyunca gerçekleştirdiğimiz doğa yürüyüşleri, kamplı veya günübirlik kaya tırmanışları, teorik - pratik eğitimler ve kış etkinlikleri ile öğrencilerimiz sadece fiziksel olarak güçlenmekle kalmaz; aynı zamanda doğada var olmanın sorumluluğunu, doğa dostu davranışları ve dayanışmayı öğrenir. Üniversite kampüsü içinde ve çevresinde düzenlediğimiz tırmanış etkinlikleri, şehir hayatının karmaşasından uzaklaşıp nefes alma fırsatı sunar.\n\nAyrıca BAÜDAKS, topluluk üyeleri arasında dayanışma ve arkadaşlık bağlarını güçlendirir. Zorlu rotaları birlikte aşarken, hem zihinsel hem de ruhsal bir gelişim yaşanır. Her yıl düzenlediğimiz özel etkinlikler -örneğin “Nusret Kaya Tırmanış Şenliği”- hem topluluğumuzu tanıtmamıza hem de dışarıdan doğaseverlerle birlikte doğada buluşmamıza vesile olur.\n\nEğer sen de doğa ile baş başa kalmak, sınırlarını zorlamak, dost çevreni genişletmek ve doğa sporlarında beceri kazanmak istiyorsan, BAÜDAKS seni bekliyor! Gel, birlikte zirvelere tırmanalım",
+    "bullets": [
+      "Ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "Duis aute irure dolor in reprehenderit in voluptate velit.",
+      "Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur."
+    ],
+    "images": {
+      "main": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.sixt.com.tr%2Fblog%2Fkamp-ve-outdoor%2Fdagcilik-sporu-hakkinda-merak-ettikleriniz&psig=AOvVaw39Cp8T-HTOvlSnJB83Uqmw&ust=1759581811503000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCICCq5eHiJADFQAAAAAdAAAAABAE",
+      "secondary": [
+        "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.sixt.com.tr%2Fblog%2Fkamp-ve-outdoor%2Fdagcilik-sporu-hakkinda-merak-ettikleriniz&psig=AOvVaw39Cp8T-HTOvlSnJB83Uqmw&ust=1759581811503000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCICCq5eHiJADFQAAAAAdAAAAABAE"
+      ]
+    }
+  },
+  "team": [
+    {
+      "id": "team-1",
+      "name": "Yunus Akıncı",
+      "role": "Başkan",
+      "bio": "boş işler müdürü",
+      "photo": "assets/img/team/team-1.jpg",
+      "social": {
+        "instagram": "https://www.instagram.com/xiznui/",
+        "facebook": "",
+        "twitter": "",
+        "linkedin": ""
+      }
+    },
+    {
+      "id": "team-2",
+      "name": "Azra Dinli",
+      "role": "Herbokolog",
+      "bio": "Ama bu da bi işe yaramıyor",
+      "photo": "assets/img/team/team-2.jpg",
+      "social": {
+        "instagram": "",
+        "facebook": "",
+        "twitter": "",
+        "linkedin": ""
+      }
+    },
+    {
+      "id": "team-3",
+      "name": "Sait Yağız Kaplan",
+      "role": "Başkan Yardımcısı",
+      "bio": "Baya iş yapıyor Guzgeş",
+      "photo": "assets/img/team/team-3.jpg",
+      "social": {
+        "instagram": "",
+        "facebook": "",
+        "twitter": "",
+        "linkedin": ""
+      }
+    }
+  ],
+  "contact": {
+    "addressLines": [
+      "Balıkesir Üniversitesi Çağış Kampüsü"
+    ],
+    "phone": "+90 (546) 594 99 72",
+    "email": "info@baudaks.com",
+    "mapEmbed": "https://www.google.com/maps?q=39.537528,28.010889&hl=tr&z=15&output=embed"
+  },
+  "socials": {
+    "instagram": "https://www.instagram.com/baudaks/",
+    "facebook": "",
+    "twitter": "",
+    "linkedin": ""
+  }
+}
