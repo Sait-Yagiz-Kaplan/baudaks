@@ -1,0 +1,10 @@
+# Local operating-system files
+.DS_Store
+Thumbs.db
+
+# Installed dependencies and local runtime configuration
+node_modules/
+.env
+.env.*
+!.env.example
+npm-debug.log*
