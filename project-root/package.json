@@ -3,7 +3,8 @@
   "name": "baudaks-mini-cms",
   "version": "0.1.0",
   "scripts": {
-    "dev": "node server.js"
+    "dev": "node start.js",
+    "start": "node start.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
